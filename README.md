@@ -20,7 +20,6 @@ I'm currently working on
     <img src="https://github.com/user-attachments/assets/ab9c16ac-0a3a-4521-ab8b-56a3fefdc11a" height="450">
 
 - making it easier to solve facility location projects - check out my package [**lokigi**](https://github.com/hsma-tools/lokigi) (early WIP!)
-- making it easier to turn Streamlit apps into pyodide-based serverless apps - find my package [**stlitepack**](https://github.com/hsma-tools/stlitepack) on [PyPi](https://pypi.org/project/stlitepack/) 
 - open-source teaching materials on
   - python for beginners
     - [book](https://hsma-programme.github.io/hsma6_intro_to_python_book/)
@@ -41,7 +40,7 @@ I'm currently working on
 
 My current favourite things to work with are
 - [Streamlit](https://streamlit.io/) (particularly serverless deployment with the amazing [stlite](https://github.com/whitphx/stlite) package)
-  - Check out my package [stlitepack]([https://](https://github.com/hsma-tools/stlitepack) if you want to convert streamlit apps to stlite apps easily 
+  - Check out my package [stlitepack](https://github.com/hsma-tools/stlitepack) on [PyPi](https://pypi.org/project/stlitepack/) if you want to convert streamlit apps to stlite apps easily 
 - [Quarto](https://quarto.org/) and the fantastic [webexercises](https://github.com/Bergam0t/webexercises), [quarto-pyodide](https://github.com/coatless-quarto/pyodide) and [quarto-stlite](https://github.com/whitphx/quarto-stlite) extensions for adding interactivity to Quarto ebooks 
   - I built the new HSMA website in Quarto! Check out the code [here](https://github.com/hsma-programme/hsma_site) and the site at [hsma.co.uk](https://hsma.co.uk)
   - All of our [course books](https://hsma.co.uk/hsma_content/books/books.html) use Quarto!
