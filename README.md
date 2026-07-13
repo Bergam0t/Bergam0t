@@ -44,7 +44,7 @@ My current favourite things to work with are
 - [Quarto](https://quarto.org/) and the fantastic [webexercises](https://github.com/Bergam0t/webexercises), [quarto-pyodide](https://github.com/coatless-quarto/pyodide) and [quarto-stlite](https://github.com/whitphx/quarto-stlite) extensions for adding interactivity to Quarto ebooks 
   - I built the new HSMA website in Quarto! Check out the code [here](https://github.com/hsma-programme/hsma_site) and the site at [hsma.co.uk](https://hsma.co.uk)
   - All of our [course books](https://hsma.co.uk/hsma_content/books/books.html) use Quarto!
-  - Check out my Quarto filters [quarto-value-box](https://github.com/Bergam0t/quarto-value-box) and [quarto-focus-list](https://github.com/Bergam0t/quarto-focus-list)
+  - Check out my Quarto filters [quarto-value-box](https://github.com/Bergam0t/quarto-value-box), [quarto-focus-list](https://github.com/Bergam0t/quarto-focus-list) and [quarto-splide-carousel](https://github.com/Bergam0t/quarto-splide-carousel)
 
 ## Chat with me!
 
