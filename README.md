@@ -77,3 +77,8 @@ A [second visual](https://github.com/Bergam0t/inpatient_timelines) is designed s
 
 Extensive customisation is available through built-in menus. 
 Multiple output types are possible, including faceted graphs, metric cards, and several summary tables.
+
+
+## A note about AI usage in my code
+
+I've been coding for over ten years, love the act of coding, and have significant concerns about the ethics and environmental impact of AI. However, I can't deny its utility as a solo maintainer when it comes to making all the features I want to include in my projects a reality. I hope you find my projects useful enough to help offset some of the downsides of AI, and will use them to help do some good in the world, or at least use them to claw back some of your time so you can spend more of it enjoying being human. For my part, I will continue to use AI critically and carefully, and try to make environmentally-conscious choices in my personal life to try and balance the scales.
