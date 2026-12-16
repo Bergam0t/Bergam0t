@@ -23,14 +23,6 @@ I completed my BA in Biological Sciences at the University of Oxford in 2011-14,
 | [**lokigi**](https://github.com/hsma-tools/lokigi) | Facility location optimisation that gives you a range of good solutions, not just the "best" one (early alpha!) | [docs](https://hsma-tools.github.io/lokigi/lokigi_docs/) |
 | [**stlitepack**](https://github.com/hsma-tools/stlitepack) | Convert standard Streamlit apps into [stlite](https://github.com/whitphx/stlite) apps that run in the browser, with no server | [docs](https://hsma-tools.github.io/stlitepack/stlitepack_docs/) · [PyPI](https://pypi.org/project/stlitepack/) |
 
-## 🚑 Simulation models
-
-Models built by others that I've contributed to.
-
-| Model | What it does | My role | Links |
-|---|---|---|---|
-| [**Devon Air Ambulance DES**](https://github.com/RichardPilbery/DAA_DES) | Discrete event simulation of air ambulance callouts, helicopter availability and patient outcomes | Reviewing, bugfixing, and adding a Streamlit front end to make the model more accessible to non-coders | [DOI](https://doi.org/10.5281/zenodo.15555521) · [hosted version code](https://github.com/hsma-tools/Air_Ambulance_DES) |
-| [**Stroke unit DES**](https://github.com/hsma-tools/stroke_model_des_hsma) | The impact of same day emergency care and CT perfusion scanning on stroke patient flow at Maidstone and Tunbridge Wells | Reviewing, bugfixing, and adding a Streamlit front end to make the model more accessible to non-coders | [docs](https://hsma-tools.github.io/stroke_model_des_hsma/) |
 
 ## 🧩 Quarto extensions
 
@@ -89,6 +81,16 @@ All of our [course books](https://hsma.co.uk/hsma_content/books/books.html) use 
 | [**Geographic Playground**](https://github.com/hsma-programme/geographic_or_ds_playground) | A longer exercise on single and multi-objective location optimisation, aimed at decision makers and commissioners |
 | [**ML Playground**](https://ml-playground.hsma.co.uk) | Forecast outpatient non-attendance (DNAs) with machine learning, using synthetic data ([code](https://github.com/hsma-programme/ml_playground_mini)) |
 | [**RL Treasure Hunt**](https://treasurehunt.hsma.co.uk) | A browser game for teaching reinforcement learning ([code](https://github.com/Bergam0t/ReinforcementLearningGame)) |
+
+## 🚑 Simulation models
+
+Models built by others that I've contributed to.
+
+| Model | What it does | My role | Links |
+|---|---|---|---|
+| [**Devon Air Ambulance DES**](https://github.com/RichardPilbery/DAA_DES) | Discrete event simulation of air ambulance callouts, helicopter availability and patient outcomes | Reviewing, bugfixing, and adding a Streamlit front end to make the model more accessible to non-coders | [DOI](https://doi.org/10.5281/zenodo.15555521) · [hosted version code](https://github.com/hsma-tools/Air_Ambulance_DES) |
+| [**Stroke unit DES**](https://github.com/hsma-tools/stroke_model_des_hsma) | The impact of same day emergency care and CT perfusion scanning on stroke patient flow at Maidstone and Tunbridge Wells | Reviewing, bugfixing, and adding a Streamlit front end to make the model more accessible to non-coders | [docs](https://hsma-tools.github.io/stroke_model_des_hsma/) |
+
 
 ## 💛 Favourite things to work with
 
