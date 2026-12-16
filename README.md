@@ -19,9 +19,18 @@ I completed my BA in Biological Sciences at the University of Oxford in 2011-14,
 
 | Package | What it does | Links |
 |---|---|---|
-| [**vidigi**](https://github.com/hsma-tools/vidigi) | Animated visualisations of entity flow from discrete event simulation event logs | [docs](https://hsma-tools.github.io/vidigi/) · [PyPI](https://pypi.org/project/vidigi/) · [paper](https://www.tandfonline.com/doi/full/10.1080/17477778.2026.2663849) |
+| [**vidigi**](https://github.com/hsma-tools/vidigi) | Animated visualisations of entity flow from discrete event simulation event logs | [docs](https://hsma-tools.github.io/vidigi/) · [PyPI](https://pypi.org/project/vidigi/) · [paper](https://www.tandfonline.com/doi/full/10.1080/17477778.2026.2663849) · [paper code](https://github.com/Bergam0t/journal_of_simulation_25_paper_vidigi_code) |
 | [**lokigi**](https://github.com/hsma-tools/lokigi) | Facility location optimisation that gives you a range of good solutions, not just the "best" one (early alpha!) | [docs](https://hsma-tools.github.io/lokigi/lokigi_docs/) |
 | [**stlitepack**](https://github.com/hsma-tools/stlitepack) | Convert standard Streamlit apps into [stlite](https://github.com/whitphx/stlite) apps that run in the browser, with no server | [docs](https://hsma-tools.github.io/stlitepack/stlitepack_docs/) · [PyPI](https://pypi.org/project/stlitepack/) |
+
+## 🚑 Simulation models
+
+Models built by others that I've contributed to.
+
+| Model | What it does | My role | Links |
+|---|---|---|---|
+| [**Devon Air Ambulance DES**](https://github.com/RichardPilbery/DAA_DES) | Discrete event simulation of air ambulance callouts, helicopter availability and patient outcomes | Reviewing, bugfixing, and adding a Streamlit front end to make the model more accessible to non-coders | [DOI](https://doi.org/10.5281/zenodo.15555521) · [hosted version code](https://github.com/hsma-tools/Air_Ambulance_DES) |
+| [**Stroke unit DES**](https://github.com/hsma-tools/stroke_model_des_hsma) | The impact of same day emergency care and CT perfusion scanning on stroke patient flow at Maidstone and Tunbridge Wells | Reviewing, bugfixing, and adding a Streamlit front end to make the model more accessible to non-coders | [docs](https://hsma-tools.github.io/stroke_model_des_hsma/) |
 
 ## 🧩 Quarto extensions
 
@@ -62,13 +71,24 @@ I completed my BA in Biological Sciences at the University of Oxford in 2011-14,
 
 | Topic | Materials |
 |---|---|
-| Python for beginners | [book](https://hsma-programme.github.io/hsma6_intro_to_python_book/) |
-| Discrete event simulation for healthcare pathways | [book](https://hsma-programme.github.io/hsma6_des_book/) · [interactive playground](https://hsma-programme.github.io/Teaching_DES_Concepts_Streamlit/) |
-| Geographic visualisation, travel time lookups and service location optimisation | [book](https://hsma-programme.github.io/hsma6_geographic_optimisation_and_visualisation_book/intro.html) · [sessions](https://hsma.co.uk/hsma_content/modules/current_module_details/3_geographic_modelling_visualisation.html) |
+| Python for beginners | [book](https://python.hsma.co.uk) |
+| Discrete event simulation for healthcare pathways | [book](https://des.hsma.co.uk) |
+| Geographic visualisation, travel time lookups and service location optimisation | [book](https://geographic.hsma.co.uk) · [sessions](https://hsma.co.uk/hsma_content/modules/current_module_details/3_geographic_modelling_visualisation.html) |
 | Web app development with Streamlit | [book](https://webapps.hsma.co.uk) · [session 1](https://github.com/hsma-programme/h6_7b_web_apps_1) · [session 2](https://github.com/hsma-programme/h6_7c_web_apps_2) |
 | Reproducible outputs with Quarto | [sessions](https://hsma.co.uk/hsma_content/modules/current_module_details/8_modern_analytics.html) |
 
 All of our [course books](https://hsma.co.uk/hsma_content/books/books.html) use Quarto, and so does the [HSMA website](https://hsma.co.uk), which I built ([code](https://github.com/hsma-programme/hsma_site)).
+
+## 🎮 Interactive playgrounds
+
+| Playground | What it does |
+|---|---|
+| [**DES Playground**](https://playground.hsma.co.uk) | Learn discrete event simulation concepts one page at a time, with animated patient flow ([code](https://github.com/hsma-programme/Teaching_DES_Concepts_Streamlit)) |
+| [**DES Playground Mini**](https://des-playground.hsma.co.uk) | Staff a virtual emergency department and watch how waits respond, in just a few minutes ([code](https://github.com/hsma-programme/des_playground_mini)) |
+| [**Geographic Playground Mini**](https://geo-playground.hsma.co.uk) | Choose where new diagnostic centres in Devon should go and see how journeys change ([code](https://github.com/hsma-programme/geographic_playground_mini)) |
+| [**Geographic Playground**](https://github.com/hsma-programme/geographic_or_ds_playground) | A longer exercise on single and multi-objective location optimisation, aimed at decision makers and commissioners |
+| [**ML Playground**](https://ml-playground.hsma.co.uk) | Forecast outpatient non-attendance (DNAs) with machine learning, using synthetic data ([code](https://github.com/hsma-programme/ml_playground_mini)) |
+| [**RL Treasure Hunt**](https://treasurehunt.hsma.co.uk) | A browser game for teaching reinforcement learning ([code](https://github.com/Bergam0t/ReinforcementLearningGame)) |
 
 ## 💛 Favourite things to work with
 
