@@ -4,7 +4,9 @@ I'm a trainer on the [Health Service Modelling Associates (HSMA) Programme](http
 
 I completed my BA in Biological Sciences at the University of Oxford in 2011-14, and my MSc in Health Data Science at the University of Exeter in 2020-21, with a focus on web app development for healthcare service improvement.
 
-🌐 [sammirosser.com](https://sammirosser.com)
+> 🌐 **For a more in-depth look at my projects, talks and teaching, visit my website: [sammirosser.com](https://sammirosser.com)**
+>
+> This page gives a quick overview of what I work on.
 
 <p>
   <a href="https://atlas.hsma.co.uk"><img height="220" alt="The Healthcare Services Analytics &amp; Decision Science Atlas" src="https://github.com/user-attachments/assets/df69d03f-a3f9-4ce8-9a37-e6fb0a87a6d7" /></a>
