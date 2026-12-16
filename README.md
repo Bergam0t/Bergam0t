@@ -7,13 +7,13 @@ I completed my BA in Biological Sciences at the University of Oxford in 2011-14,
 🌐 [sammirosser.com](https://sammirosser.com)
 
 <p>
-  <a href="https://atlas.hsma.co.uk"><img height="220" alt="The HSMA Atlas" src="https://github.com/user-attachments/assets/df69d03f-a3f9-4ce8-9a37-e6fb0a87a6d7" /></a>
+  <a href="https://atlas.hsma.co.uk"><img height="220" alt="The Healthcare Services Analytics &amp; Decision Science Atlas" src="https://github.com/user-attachments/assets/df69d03f-a3f9-4ce8-9a37-e6fb0a87a6d7" /></a>
   <a href="https://hsma-tools.github.io/vidigi/"><img height="220" alt="An animation made with vidigi, showing patients moving through a simulated healthcare service" src="https://github.com/user-attachments/assets/ce1b1959-f499-4d60-a0cc-353180c61d87" /></a>
 </p>
 
 ## 🗺️ Currently working on
 
-- **[The HSMA Atlas](https://atlas.hsma.co.uk)**: a community-owned atlas of useful tools, packages, projects, techniques and graphs for people working in healthcare services in the UK
+- **[The Healthcare Services Analytics & Decision Science Atlas](https://atlas.hsma.co.uk)**: a community-owned atlas of useful tools, packages, projects, techniques and graphs for people working in healthcare services in the UK
 
 ## 📦 Python packages
 
